@@ -1,0 +1,12 @@
+.DS_Store
+._*
+build/
+*.o
+*.dSYM/
+*.mp4
+*.mov
+*.m4v
+*.png
+*.jpg
+*.jpeg
+*.log
